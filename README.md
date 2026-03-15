@@ -54,7 +54,7 @@ Este archivo incluye:
 
 4. **Acceder a la aplicación**:
 
-   Abre tu navegador y visita:
+   En el navegador se usa:
    - Panel de estado del sistema: http://127.0.0.1:8000/
    - Lista de snapshots: http://127.0.0.1:8000/historial/
 
