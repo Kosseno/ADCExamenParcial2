@@ -48,3 +48,7 @@ def save_snapshot(request):
 def snapshot_list(request):
     snapshots = Snapshot.objects.order_by("-created_at")[:100]
     return render(request, "sistema/snapshot_list.html", {"snapshots": snapshots})
+
+
+def integrantes(request):
+    return render(request, "sistema/integrantes.html")
